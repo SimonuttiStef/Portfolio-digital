@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currículum - Tu Nombre</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        header {
+            background: linear-gradient(135deg, #2c3e50, #3498db);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        header .title {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .contact-info {
+            margin-top: 15px;
+            font-size: 0.9em;
+        }
+        .contact-info span {
+            margin: 0 10px;
+        }
+        section {
+            padding: 30px 40px;
+            border-bottom: 1px solid #eee;
+        }
+        section:last-child {
+            border-bottom: none;
+        }
+        h2 {
+            color: #2c3e50;
+            font-size: 1.5em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+            display: inline-block;
+        }
+        .summary {
+            background: #f9f9f9;
+            padding: 20px;
+            border-left: 4px solid #3498db;
+            font-style: italic;
+        }
+        .experience-item, .education-item {
+            margin-bottom: 25px;
+        }
+        .experience-item h3, .education-item h3 {
+            color: #2c3e50;
+            font-size: 1.1em;
+        }
+        .experience-item .company, .education-item .institution {
+            color: #3498db;
+            font-weight: 600;
+        }
+        .experience-item .date, .education-item .date {
+            color: #7f8c8d;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+        .experience-item ul {
+            margin-left: 20px;
+            margin-top: 10px;
+        }
+        .experience-item li {
+            margin-bottom: 5px;
+        }
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill {
+            background: #3498db;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9em;
+        }
+        .languages {
+            display: flex;
+            gap: 20px;
+        }
+        .language {
+            text-align: center;
+            padding: 15px;
+            background: #f9f9f9;
+            border-radius: 8px;
+            flex: 1;
+        }
+        .language strong {
+            display: block;
+            color: #2c3e50;
+        }
+        @media print {
+            body { background: white; padding: 0; }
+            .container { box-shadow: none; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Stefano Simmonutti</h1>
+            <div class="title">Estudiante universitario</div>
+            <div class="contact-info">
+                <span>📧 stefanosimonutti05@gmail.com</span>
+                <span>📍 Rafaela, Argentina</span>
+            </div>
+        </header>
+
+        <section>
+            <h2>Experiencia Laboral</h2>
+            
+            <div class="experience-item">
+                <h3>Pasante</h3>
+                <div class="company">Wiltel</div>
+                <div class="date">mayo 2024 - julio 2024</div>
+                <ul>
+                    <li>Reinstalación de software de routers para el uso del cliente</li>
+                </ul>
+            </div>
+        </section>
+        <section>
+            <h2>Formación Académica</h2>
+            <div class="education-item">
+                <h3>Técnico en informática profesional y personal</h3>
+                <div class="institution">Escuela de Educación Técnica N° 495 "Malvinas Argentinas"</div>
+                <div class="date">2019 - 2024</div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Proyectos universitarios</h2>
+            
+            <div class="education-item">
+               <div class="description"><h3>Videojuego desarrollado en equipo</div>
+                <h4>La mancha: videojuego inspirado en el juego de recreo del mismo nombre</h4>
+                <div class="description">Trabajo realizado: Programación y creación de documentos</div>
+                <div class="video">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/7w5AMvI6JdI" frameborder="0" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+   
+
+        <section>
+            <h2>Habilidades</h2>
+            <div class="skills-grid">
+                <span class="skill">Manejo de microsoft office</span>
+                <span class="skill">Edición de videos e imagenes</span>
+                <span class="skill">Desarrollo en godot</span>
+            </div>
+        </section>
+
+        <section>
+            <h2>Idiomas</h2>
+            <div class="languages">
+                <div class="language">
+                    <strong>Español</strong>
+                    Nativo
+                </div>
+                <div class="language">
+                    <strong>Inglés</strong>
+                    Nivel (B1)
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
